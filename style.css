@@ -1,0 +1,38 @@
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+
+}
+
+body {
+      font-family: Arial, sans-serif;
+     text-align: center; 
+      background: #f0f0f0;
+      padding: 30px;
+    }
+    h2{
+        display: inline-block;
+        background-color: greenyellow;
+        font-size: 1rem;
+        text-transform: capitalize;
+    }
+    input {
+      padding: 10px;
+      font-size: 16px;
+    }
+    button {
+      padding: 10px 20px;
+      font-size: 16px;
+      margin-left: 10px;
+      cursor: pointer;
+    }
+    .weather-box {
+     margin-top: 20px;
+      padding: 20px;
+      background: white;
+      display: inline-block; 
+      border-radius: 10px;
+      box-shadow: 0 0 10px #ccc;
+    }
